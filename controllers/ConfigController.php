@@ -8,21 +8,12 @@
 
 namespace humhub\modules\onlineUsers\controllers;
 
-use humhub\modules\admin\permissions\ManageModules;
 use humhub\modules\admin\components\Controller;
 use humhub\modules\onlineUsers\models\Config;
 use Yii;
 
 class ConfigController extends Controller
 {
-    /**
-     * @inheritdoc
-     */
-    public function getAccessRules()
-    {
-        return [['permissions' => ManageModules::class]];
-    }
-
     public function actionIndex()
     {
         $config = new Config();

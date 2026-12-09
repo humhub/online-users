@@ -9,7 +9,7 @@
 namespace humhub\modules\onlineUsers\widgets;
 
 use humhub\components\Widget;
-use humhub\modules\admin\permissions\ManageModules;
+use humhub\modules\admin\permissions\ManageSettings;
 use humhub\modules\onlineUsers\models\Config;
 use humhub\modules\onlineUsers\Module;
 use humhub\modules\onlineUsers\services\UserService;
@@ -51,7 +51,7 @@ class SidebarWidget extends Widget
      */
     private function getMenu(): array
     {
-        if (!Yii::$app->user->can(ManageModules::class)) {
+        if (!Yii::$app->user->can(ManageSettings::class)) {
             return [];
         }
 
